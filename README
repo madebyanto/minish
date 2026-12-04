@@ -1,0 +1,10 @@
+Minish
+
+A minimal command-line shell written in C for Rinux.
+
+Building
+---
+
+To compile the project, run the build script:
+
+    bash build.sh

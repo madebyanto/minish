@@ -1,0 +1,1 @@
+make clean && make && echo "[ OK ] Build successful" || echo "[ ERROR ] Build failed"
